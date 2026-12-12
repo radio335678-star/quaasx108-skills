@@ -1,0 +1,11 @@
+{
+  "name": "quaasx108",
+  "version": "1.0.0",
+  "description": "Read-only directory of QuaasX108 medical AI workspaces across 5 medical systems, clinician-authored guides, free NCISM BAMS study materials, and corporate/IEC verification.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "quaasx108": {
+      "httpUrl": "https://quaasx108.com/mcp"
+    }
+  }
+}
